@@ -1,0 +1,17 @@
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<!--  Homepage  -->
+<url>
+<loc>https://www.thethreereasons.co.uk/</loc>
+<lastmod>2026-12-13</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1.0</priority>
+</url>
+<!--  Menu Page  -->
+<url>
+<loc>https://www.largswebdesign.co.uk/menu.html</loc>
+<lastmod>2026-12-13</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+
+</urlset>
