@@ -894,7 +894,7 @@
             "title": "Menu",
             "description": "Search for any ingredient or meal, show Vegetarian or Gluten Free options only, and shortlist your favourite dishes.",
             "buttonText": "Menu",
-            "link": "/menu",
+            "link": "menu/",
             "primary": true,
             "show": true
           },
