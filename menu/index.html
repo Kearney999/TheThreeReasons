@@ -1,4 +1,20 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title id="pageTitle">Loading Menu... | The Three Reasons</title><link rel="stylesheet" href="/_astro/menu.BnPXN7kJ.css"></head><body><div class="menu-container"><div class="top-nav"><a href="/" class="back-btn">← The Three Reasons App</a></div><div class="header-banner"><h1 id="bannerTitle">Loading...</h1><p id="bannerSubtitle">Please wait while the menu loads.</p></div><!-- Generic Notes Section --><div class="generic-notes-container" id="genericNotesContainer"></div><!-- Search & Quick Filter Bar --><div class="search-section"><div class="search-wrapper"><input type="text" id="searchInput" placeholder="Search menu..." class="search-input"><button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search">✕</button></div><div class="dietary-toggles"><button type="button" class="badge-filter-btn" data-badge="GF">GF Only</button><button type="button" class="badge-filter-btn" data-badge="V">V Only</button></div></div><!-- Category Slider Pills --><nav class="category-hero-slider" id="categorySlider"><button class="category-pill active" data-category="All">All</button><button class="category-pill fav-pill" data-category="Favourites">Favourites ❤️ <span id="favCount">0</span></button></nav><!-- Category Blocks Container --><div id="menuContentArea"><div style="text-align: center; padding: 40px; color: #666;">Loading menu items...</div></div><!-- Dynamic Empty State --><div id="emptyState" class="empty-state" style="display: none;"><span id="emptyIcon" class="empty-icon">🔍</span><h3 id="emptyTitle">No items found</h3><p id="emptyStateText">No dishes match your current filter criteria.</p></div></div><!-- Image Modal Dialog --><dialog id="dishModal" class="dish-modal"><div class="modal-container"><button type="button" id="closeModal" class="close-btn">&times;</button><img id="modalImage" class="modal-img" src="" alt="Dish Preview"><div id="modalCaption" class="modal-caption"></div></div></dialog><!-- Runtime Client-Side Hydration Script --><script>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="index, follow"><title>Menu | The Three Reasons</title><meta name="description" content="Explore the menu for The Three Reasons in Largs."><link rel="canonical" href="https://www.thethreereasons.co.uk/menu/"><script async src="https://www.googletagmanager.com/gtag/js?id=G-868VE5ZVSS"></script><script>(function(){const gaId = "G-868VE5ZVSS";
+
+          window.dataLayer = window.dataLayer || [];
+          function gtag() { dataLayer.push(arguments); }
+          gtag('js', new Date());
+          gtag('config', gaId, { send_page_view: true });
+
+          window.trackButtonClick = function (buttonName) {
+            if (typeof gtag === 'function') {
+              gtag('event', 'nfc_hub_click', {
+                button_name: buttonName,
+                page_location: window.location.href,
+              });
+            }
+          };
+        })();</script><link rel="stylesheet" href="/_astro/menu.DDUIDckm.css"><style>.site-footer{text-align:center;color:#66605c;border-top:1px dashed #5c244433;width:100%;max-width:680px;margin:28px auto 8px;padding:14px 12px 0;font-size:.78rem;line-height:1.5}.site-footer a{color:#5c2444;text-underline-offset:2px;font-weight:700;text-decoration:underline}.site-footer a:hover{color:#c84828}
+</style></head><body><div class="menu-container"><div class="top-nav"><a href="/" class="back-btn">← The Three Reasons App</a></div><div class="header-banner"><h1 id="bannerTitle">Loading...</h1><p id="bannerSubtitle">Please wait while the menu loads.</p></div><!-- Generic Notes Section --><div class="generic-notes-container" id="genericNotesContainer"></div><!-- Search & Quick Filter Bar --><div class="search-section"><div class="search-wrapper"><input type="text" id="searchInput" placeholder="Search menu..." class="search-input"><button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search">✕</button></div><div class="dietary-toggles"><button type="button" class="badge-filter-btn" data-badge="GF">GF Only</button><button type="button" class="badge-filter-btn" data-badge="V">V Only</button></div></div><!-- Category Slider Pills --><nav class="category-hero-slider" id="categorySlider"><button class="category-pill active" data-category="All">All</button><button class="category-pill fav-pill" data-category="Favourites">Favourites ❤️ <span id="favCount">0</span></button></nav><!-- Category Blocks Container --><div id="menuContentArea"><div style="text-align: center; padding: 40px; color: #666;">Loading menu items...</div></div><!-- Dynamic Empty State --><div id="emptyState" class="empty-state" style="display: none;"><span id="emptyIcon" class="empty-icon">🔍</span><h3 id="emptyTitle">No items found</h3><p id="emptyStateText">No dishes match your current filter criteria.</p></div></div><dialog id="dishModal" class="dish-modal"><div class="modal-container"><button type="button" id="closeModal" class="close-btn">&times;</button><img id="modalImage" class="modal-img" src="" alt="Dish Preview"><div id="modalCaption" class="modal-caption"></div></div></dialog><script>
     let siteConfig = {};
     let activeCategories = new Set();
     let isFavouritesMode = false;
@@ -37,7 +53,7 @@
       const showPhotos = menuSettings.showMenuPhotos !== false;
 
       // Set Header Titles
-      document.getElementById('pageTitle').textContent = (menuSettings.title || 'The Three Reasons Menu') + ' | Business Name';
+      document.title // SKSK27/12/26 REPLACED document.getElementById('pageTitle').textContent = (menuSettings.title || 'The Three Reasons Menu') + ' | Business Name';
       document.getElementById('bannerTitle').textContent = menuSettings.title || 'Our Menu';
       document.getElementById('bannerSubtitle').textContent = menuSettings.subtitle || '';
 
@@ -449,4 +465,4 @@
       setMenuState(false);
     }
   });
-</script></body></html>
+</script><footer class="site-footer"><p>Designed &amp; powered by <a href="https://www.largswebdesign.co.uk/?utm_source=thethreereasons&amp;utm_medium=referral&amp;utm_campaign=footer_credit" target="_blank" rel="noopener noreferrer" onclick="window.trackButtonClick &amp;&amp; window.trackButtonClick('footer_largs_web_design')">Largs Web Design</a> — websites &amp; digital menus for Ayrshire businesses.</p></footer></body></html>
